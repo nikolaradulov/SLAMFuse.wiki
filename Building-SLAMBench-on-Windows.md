@@ -34,4 +34,7 @@
 	3. Build slambench: _make slambench_
 
 * To test the functionlity of the SLAMBench installation:
+        * build lsdslam as an algorithm (or prefered)
+        * install prefered dataset : eg make datasets/ICL_NUIM/living_room_traj2_loop.slam
+
 		
