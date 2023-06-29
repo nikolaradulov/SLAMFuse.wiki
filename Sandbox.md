@@ -35,8 +35,8 @@ So what if instead of having to go trough all this whenever one of the programs 
     * Build the container. In this phase the libraries are installed and the application is built: `docker build . -t slambench/version1`
     * Run the container. In this stage everything is copied to the mounted volume: `docker run --mount source=version1-vol,target=/mnt/volume slambench/version1`
 4. Do the same for app2
-5. Build the loader container. Inside _Loader_ do : `docker run --mount source=version1-vol,target=/usr/local slambench/loader /usr/local/app1.so`
-
+5. Build the loader container. Inside _Loader_ do : `docker build . -t slambench/loader`
+6. Now you simply have to run the container wioth the volume you wish mounted. Beware that to make it closer to current SLAMBench implementation the location of the shared libnery to be loaded must be passed as an argument to the docker run command: `docker run --mount source=version1-vol,target=/usr/local slambench/loader /usr/local/app1.so`. This could be modified such that the container always loads the same named file from the same location. The file would always be on the volume and as such only mounting to the right place would be required. 
    
 
 
