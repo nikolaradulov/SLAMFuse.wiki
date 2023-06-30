@@ -26,7 +26,7 @@ Version 1:
   
 ![diagram](https://github.com/nikolaradulov/slambench/assets/62757977/ee57c997-a4fe-41cd-b5a5-7665f2804ad0)
 
-<br>
+
 Version 2
 ![diagramv2](https://github.com/nikolaradulov/slambench/assets/62757977/f97d84df-5775-4c43-953f-39c48a8521c4)
 
