@@ -15,5 +15,10 @@ The main concern lies in separating the independent components of the benchmark:
 * the code that puts the 2 in contact and analyses the performance 
 
 As mentioned above,the desire to do so comes from the wish to get rid of annoying dependency issues that arrise from all these different components being developed separately. In order to successfully separate them we use docker containers and volumes. 
-**Docker container ** = lightweight, standalone, and executable software package that includes everything needed to run an application, including the code, runtime, system tools, libraries, and dependencies. It provides an isolated and consistent environment, ensuring that the application behaves the same regardless of the underlying infrastructure. 
+
+**Docker container** = lightweight, standalone, and executable software package that includes everything needed to run an application, including the code, runtime, system tools, libraries, and dependencies. It provides an isolated and consistent environment, ensuring that the application behaves the same regardless of the underlying infrastructure.
+ 
 **Docker volume** = A Docker volume is a designated location for persistently storing data that can be shared between containers and the host machine. It allows data to be decoupled from the container's lifecycle, ensuring its persistence even when containers are stopped or removed.
+
+The UML diagram bellow illustrates the basics of our architecture.  
+![diagram](https://github.com/nikolaradulov/slambench/assets/62757977/ee57c997-a4fe-41cd-b5a5-7665f2804ad0)
