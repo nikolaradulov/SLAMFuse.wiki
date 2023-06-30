@@ -36,5 +36,6 @@
 * To test the functionlity of the SLAMBench installation:
         * build lsdslam as an algorithm (or prefered)
         * install prefered dataset : eg make datasets/ICL_NUIM/living_room_traj2_loop.slam
+        * run: eg `./build/bin/slambench -i datasets/ICL_NUIM/living_room_traj2_loop.slam -load build/lib/liblsdslam-cpp-library.so -o ICL_lsd --gui true`
 
 		
