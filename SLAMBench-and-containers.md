@@ -38,8 +38,12 @@ An easier solution might be to have the algorithms running on independent instan
 * Most separation
 * Easier to add algorithms in the future
 * Tougher solution to implement
+![architecture v2](https://github.com/nikolaradulov/slambench/assets/62757977/9a81cc80-40cb-462f-a35f-8e94d5a4e050)
+
+
 
 Another idea would be to have independent containers with unique images for each algorithm, the image being essentially a SLAMBench build with the dependencies for a specific algorithm, with the same algorithm always being loaded. 
 * Easy to implement 
 * should use more storage ( significant?)
-* Might be harder for users to add new algorithms ( migh is the important word. I believe it can be automated however)
+* Might be harder for users to add new algorithms ( might is the important word. I believe it can be automated however)
+![architecture v3](https://github.com/nikolaradulov/slambench/assets/62757977/ca5b1e74-5e4f-423c-8b58-82ef9a848356)
