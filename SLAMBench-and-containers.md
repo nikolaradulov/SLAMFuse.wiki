@@ -30,3 +30,16 @@ Version 1:
 Version 2
 ![diagramv2](https://github.com/nikolaradulov/slambench/assets/62757977/f97d84df-5775-4c43-953f-39c48a8521c4)
 
+**06/07/2023**: 
+Currently slambench allows for multiple algorithms to be loaded at the same time in order to ease the comparison between algorithms. The models proposed above assume that the algorithm volumes contain the dependencies needed and that on execution inside the benchmark these are loaded inside the main container for execution. In order for this model to work the solution would be to have each volume mounted into a separate location within the main container, with the algorithms only searching for dependencies within their volumes. 
+* To ensure this the folder structure and the code of the algorithms needs to be modified such that the directory structure within each volume mirrors the required structure for the algorithm to find its dependencies.
+
+An easier solution might be to have the algorithms running on independent instances of the main container that communicate together to a visualizer tool in order to enable comparison between algorithms. 
+* Most separation
+* Easier to add algorithms in the future
+* Tougher solution to implement
+
+Another idea would be to have independent containers with unique images for each algorithm, the image being essentially a SLAMBench build with the dependencies for a specific algorithm, with the same algorithm always being loaded. 
+* Easy to implement 
+* should use more storage ( significant?)
+* Might be harder for users to add new algorithms ( migh is the important word. I believe it can be automated however)
