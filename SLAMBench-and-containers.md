@@ -38,7 +38,8 @@ An easier solution might be to have the algorithms running on independent instan
 * Most separation
 * Easier to add algorithms in the future
 * Tougher solution to implement
-![architecture v2](https://github.com/nikolaradulov/slambench/assets/62757977/9a81cc80-40cb-462f-a35f-8e94d5a4e050)
+![architecture v2-2](https://github.com/nikolaradulov/slambench/assets/62757977/46e58219-a9f3-4205-9ed1-d3b499db588e)
+
 
 
 
