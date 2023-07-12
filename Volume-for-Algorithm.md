@@ -18,7 +18,6 @@ docker run -d \
    --mount source=lsdslam-vol,destination=/deps/lsdslam \
    lsdslam-deps
 ```
-
 # Source code of related algorithms
 ```
 git clone --branch cpp https://github.com/yuhaozhang7/lsd_slam.git
