@@ -4,13 +4,13 @@ For each algorithm, we create a container that can install all dependencies of a
 Dependencies are installed in `/deps/[algorithm_name]/` and `algorithm.a` is in `/deps/[algorithm_name]/lib`. These will then be mounted into a volume
 
 # Procedures
-use lsdslam as example
+**use lsdslam as example**
 
-cd /path/to/dockerfile
+* cd /path/to/dockerfile
 
-docker build -t lsdslam-deps .
+* docker build -t lsdslam-deps .
 
-docker run -d \
-  --name=lsdslam\
-  --mount source=lsdslam-vol,destination=/deps/lsdslam \
-  lsdslam-deps
+* docker run -d \
+*   --name=lsdslam\
+*   --mount source=lsdslam-vol,destination=/deps/lsdslam \
+*   lsdslam-deps
