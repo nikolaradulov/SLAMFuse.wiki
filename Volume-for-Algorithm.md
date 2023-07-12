@@ -8,7 +8,9 @@ Dependencies are installed in `/deps/[algorithm_name]/` and `algorithm.a` is in 
 
 * cd /path/to/dockerfile
 * docker build -t lsdslam-deps .
-* ```docker run -d \
+```
+docker run -d \
    --name=lsdslam\
    --mount source=lsdslam-vol,destination=/deps/lsdslam \
-   lsdslam-deps```
+   lsdslam-deps
+```
