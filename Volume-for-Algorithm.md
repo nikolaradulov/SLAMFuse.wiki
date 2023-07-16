@@ -18,6 +18,10 @@ docker run -d \
    --mount source=lsdslam-vol,destination=/deps/lsdslam \
    lsdslam-deps
 ```
+Use script:
+```
+./slambench/scripts/alg_volume.sh kfusion
+```
 # Source code of related algorithms
 LSD-SLAM
 ```
