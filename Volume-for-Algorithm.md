@@ -44,3 +44,7 @@ ORB-SLAM3
 ```
 git clone --branch master https://github.com/yuhaozhang7/ORB_SLAM3.git orbslam3
 ```
+Open-VINS
+```
+git clone --branch rpng-master https://github.com/yuhaozhang7/open_vins.git openvins
+```
