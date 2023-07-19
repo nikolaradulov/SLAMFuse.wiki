@@ -1,5 +1,5 @@
 # Populate volume using container of algorithm
-In the volume of algorithm are everything inside /deps/[algorithm-name]/, it contains all the dependencies of algorithm. 
+In the volume of algorithm are everything inside `/deps/[algorithm-name]/`, it contains all the dependencies of algorithm. 
 
 1. `lib` directory: all libraries of algorithm, include the _final algorithm library_ will be run on SLAMBench (ie. `liborbslam3-original-library.so`).
 2. `wrapper` directory: contains `libslambench-c-wrapper.so` and `null.cpp` which are used to generate dynamic library of algorithm. 
