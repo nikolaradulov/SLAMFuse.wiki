@@ -20,7 +20,10 @@ docker run -d \
 ```
 Use script:
 ```
-./slambench/scripts/alg_volume.sh kfusion
+cd path/to/slambench/script
+```
+```
+./alg_volume.sh kfusion
 ```
 # Source code of related algorithms
 LSD-SLAM
