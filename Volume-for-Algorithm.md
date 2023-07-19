@@ -1,7 +1,5 @@
 # Populate volume using container of algorithm
-For each algorithm, we create a container that can install all dependencies of algorithm. With dependencies, unbuild SLAMBench, and source code of algorithm, we are also able to generate a static library (.a file) for algorithm. This library, `algorithm.a`, can then be used to generated dynamic library for algorithm `algorithm.so` with the help of `libslambench-c-wrapper.a`, just make sure that common libraries that are linked to `algorithm.a` should also linked to `algorithm.so`
-
-Dependencies are installed in `/deps/[algorithm_name]/` and `algorithm.a` is in `/deps/[algorithm_name]/lib`. These will then be mounted into a volume
+In the volume of algorithm are everything inside /deps/[algorithm-name]/, it contains all the dependencies of algorithm. The `lib` directory has all libraries of algorithm, include the _final algorithm library_ will be run on SLAMBench (ie. `liborbslam3-original-library.so`). The `wrapper` directory has `libslambench-c-wrapper.so` and `null.cpp` which are used to generate dynamic library of algorithm. The `libpath.txt` contains the command `export LD_LIBRARY_PATH=...` which are needed to declare the path to all dynamic libraries that are linked to _final algorithm library_
 
 # Procedures
 **use ORB-SLAM3 as example**
