@@ -1,11 +1,9 @@
 # Populate volume using container of algorithm
 In the volume of algorithm are everything inside /deps/[algorithm-name]/, it contains all the dependencies of algorithm. 
 
-`lib` directory: all libraries of algorithm, include the _final algorithm library_ will be run on SLAMBench (ie. `liborbslam3-original-library.so`).
-
-`wrapper` directory: contains `libslambench-c-wrapper.so` and `null.cpp` which are used to generate dynamic library of algorithm. 
-
-`libpath.txt`: contains the command `export LD_LIBRARY_PATH=...` which are needed to declare the path to all dynamic libraries that are linked to _final algorithm library_ before run it.
+1. `lib` directory: all libraries of algorithm, include the _final algorithm library_ will be run on SLAMBench (ie. `liborbslam3-original-library.so`).
+2. `wrapper` directory: contains `libslambench-c-wrapper.so` and `null.cpp` which are used to generate dynamic library of algorithm. 
+3. `libpath.txt`: contains the command `export LD_LIBRARY_PATH=...` which are needed to declare the path to all dynamic libraries that are linked to _final algorithm library_ before run it.
 
 # Procedures
 **use ORB-SLAM3 as example**
