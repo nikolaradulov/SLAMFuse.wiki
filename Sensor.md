@@ -8,6 +8,8 @@
 * **Attributes:** [**void** *Data;]
 
 ### class DeserialisedFrame : public SLAMFrame
+* **Attributes:** [**FrameBuffer **&buffer_; **FILE** *file_; **size_t** offset_;]
+* Setter and Getter
 
 ### class SLAMFileFrame : public SLAMFrame <br />
 * **Attributes:** [**callback_t** ProcessCallback; **std::string** filename;] <br />
@@ -20,3 +22,6 @@
 * **void \*TxtFileFrame::LoadCameraFile()** <br />
   // load the data based on **filename** and **input_pixel_format**, if camera->PixelFormat != input_pixel_format, convert the data and return
 ### class ImageFileFrame : public SLAMFileFrame
+* **void* ImageFileFrame::LoadFile()** <br />
+  // LoadPng() or LoadPbm() based on substr of filename
+
