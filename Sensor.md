@@ -10,9 +10,9 @@
 ### class DeserialisedFrame : public SLAMFrame
 
 ### class SLAMFileFrame : public SLAMFrame <br />
-* [**callback_t** ProcessCallback; **std::string** filename;]   // typedef void (*callback_t)(SLAMFileFrame *, void *);
+* [**callback_t** ProcessCallback; **std::string** filename;] ===> typedef void (*callback_t)(SLAMFileFrame *, void *);
 
 ### class TxtFileFrame : public SLAMFileFrame <br />
 * [**pixelformat::EPixelFormat** input_pixel_format;]
-* void *TxtFileFrame::LoadFile()    // call LoadCameraFile() if FrameSensor is camera or depth type
+* void *TxtFileFrame::LoadFile() ===> call LoadCameraFile() if FrameSensor is camera or depth type
 ### class ImageFileFrame : public SLAMFileFrame
