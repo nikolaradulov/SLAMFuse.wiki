@@ -15,8 +15,8 @@
 
 ### class TxtFileFrame : public SLAMFileFrame <br />
 * [**pixelformat::EPixelFormat** input_pixel_format;]
-* void *TxtFileFrame::LoadFile() <br />
+* **void *TxtFileFrame::LoadFile()** <br />
   // call LoadCameraFile() if FrameSensor is camera or depth type
-* void *TxtFileFrame::LoadCameraFile() <br />
+* **void *TxtFileFrame::LoadCameraFile()** <br />
   // load the data based on **filename** and **input_pixel_format**, if camera->PixelFormat != input_pixel_format, convert the data and return
 ### class ImageFileFrame : public SLAMFileFrame
