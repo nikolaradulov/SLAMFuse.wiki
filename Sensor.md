@@ -22,6 +22,6 @@
 * **void \*TxtFileFrame::LoadCameraFile()** <br />
   // load the data based on **filename** and **input_pixel_format**, if camera->PixelFormat != input_pixel_format, convert the data and return
 ### class ImageFileFrame : public SLAMFileFrame
-* **void* ImageFileFrame::LoadFile()** <br />
+* ** void* ImageFileFrame::LoadFile() ** <br />
   // LoadPng() or LoadPbm() based on substr of filename
 
