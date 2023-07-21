@@ -24,4 +24,8 @@
 ### class ImageFileFrame : public SLAMFileFrame
 * **void\* ImageFileFrame::LoadFile()** <br />
   // LoadPng() or LoadPbm() based on substr of filename
+### Other Functions
+* **template <typename DType> bool ParseElem(const std::string &str, DType &result);**
+* **template<pixelformat::EPixelFormat input_format, pixelformat::EPixelFormat output_format> void\* ConvertPixels(void \*input, size_t pxl_count);**
+
 
