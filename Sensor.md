@@ -4,5 +4,5 @@
 > class SLAMInMemoryFrame : public SLAMFrame
 > class DeserialisedFrame : public SLAMFrame
 > class SLAMFileFrame : public SLAMFrame
-> > class TxtFileFrame : public SLAMFileFrame
-> > class ImageFileFrame : public SLAMFileFrame
+> class TxtFileFrame : public SLAMFileFrame
+> class ImageFileFrame : public SLAMFileFrame
