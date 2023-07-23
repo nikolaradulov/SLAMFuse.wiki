@@ -8,7 +8,7 @@
 * **Attributes:** [**void** *Data;]
 
 ### class DeserialisedFrame : public SLAMFrame
-* **Attributes:** [**FrameBuffer **&buffer_; **FILE** *file_; **size_t** offset_;]
+* **Attributes:** [**FrameBuffer** &buffer_; **FILE** *file_; **size_t** offset_;]
 * Setter and Getter
 
 ### class SLAMFileFrame : public SLAMFrame <br />
