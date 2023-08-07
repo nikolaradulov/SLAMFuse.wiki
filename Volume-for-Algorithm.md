@@ -27,6 +27,7 @@ cd path/to/slambench/script
 ```
 # Source code of related algorithms
 All of these are modified to used by corresponding dockerfile, using `cmake ..` and `make` independently won't work. For example, I comment out the `find_package(Eigen3)`, and specify `EIGEN3_INCLUDE_DIR` explicitly using `-DEIGEN3_INCLUDE_DIR=/path/to/.../` because all deps of the algorithm are installed at particular location.
+<br>
 LSD-SLAM
 ```
 git clone --branch cpp https://github.com/yuhaozhang7/lsd_slam.git lsdslam
