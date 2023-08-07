@@ -25,6 +25,17 @@ cd path/to/slambench/script
 ```
 ./alg_volume.sh orbslam3
 ```
+if you do not have slambench container, then create a directory `/deps/` at root
+```
+sudo docker cp orbslam3:/deps/orbslam3/ /deps/orbslam3/
+```
+```
+cd /path/to/slambench/
+```
+```
+./build/bin/slambench -i ./datasets/ICL_NUIM/living_room_traj2_loop.slam -load /deps/orbslam3/lib/liborbslam3-original-library.so --gui true
+```
+use `docker rm orbslam3` `docker rmi orbslam3-deps` `docker volume rm orbslam3-vol` `docker system prune` to clean the memory.
 # Source code of related algorithms
 All of these are modified to used by corresponding dockerfile, using `cmake ..` and `make` independently won't work. For example, I comment out the `find_package(Eigen3)`, and specify `EIGEN3_INCLUDE_DIR` explicitly using `-DEIGEN3_INCLUDE_DIR=/path/to/.../` because all deps of the algorithm are installed at particular location.
 <br><br>
