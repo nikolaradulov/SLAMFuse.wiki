@@ -37,7 +37,7 @@ cd /path/to/slambench/
 ```
 use `docker rm orbslam3` `docker rmi orbslam3-deps` `docker volume rm orbslam3-vol` `docker system prune` to clean the memory.
 # Source code of related algorithms
-All of these are modified to used by corresponding dockerfile, using `cmake ..` and `make` independently won't work. For example, I comment out the `find_package(Eigen3)`, and specify `EIGEN3_INCLUDE_DIR` explicitly using `-DEIGEN3_INCLUDE_DIR=/path/to/.../` because all deps of the algorithm are installed at particular location.
+All of these are modified in order to be used by corresponding dockerfile, you CANNOT complie them using normal `cmake ..` and `make`. For example, I comment out the `find_package(Eigen3)`, and specify `EIGEN3_INCLUDE_DIR` explicitly using `-DEIGEN3_INCLUDE_DIR=/path/to/.../` because all deps of the algorithm are installed at particular location.
 <br><br>
 LSD-SLAM
 ```
