@@ -369,5 +369,5 @@ These are
 ` python3 starter.py run -t gui  -dv FDRAGON -d indoor_forward_3_snapdragon_with_gt.slam -a lsdslam/liblsdslam-cpp-library.so `
 
 * SLAMBench can take extra arguments on runtime. Going forward the plan is for those to be loaded from config-files. Currently the arguments can be passed at the end of the starter.py command , after the _--_ specifiers. 
-` python3 starter.py run -t gui  -dv FDRAGON -d indoor_forward_3_snapdragon_with_gt.slam -a lsdslam/liblsdslam-cpp-library.so -- --log-file log.txt '
+` python3 starter.py run -t gui  -dv FDRAGON -d indoor_forward_3_snapdragon_with_gt.slam -a lsdslam/liblsdslam-cpp-library.so -- --log-file log.txt `
 
