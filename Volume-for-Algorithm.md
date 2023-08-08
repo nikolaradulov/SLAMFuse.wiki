@@ -37,7 +37,7 @@ cd /path/to/slambench/
 ```
 use `docker rm orbslam3` `docker rmi orbslam3-deps` `docker volume rm orbslam3-vol` `docker system prune` to clean the memory.
 
-# Full Procedures
+# Full Procedures: Docker for Algorithms ONLY
 ```
 git clone --branch algorithm_volume https://github.com/nikolaradulov/slambench.git slambench
 ```
