@@ -53,7 +53,7 @@ cd /path/to/slambench/script
 ```
 ./alg_volume.sh orbslam3
 ```
-After it, you would have IMAGE: orbslam3-deps, CONTAINER: orbslam3, VOLUME: orbslam3-vol
+now, you have IMAGE: orbslam3-deps, CONTAINER: orbslam3, VOLUME: orbslam3-vol
 ```
 sudo docker cp orbslam3:/deps/orbslam3/ /deps/orbslam3/
 ```
