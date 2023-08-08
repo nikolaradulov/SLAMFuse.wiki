@@ -36,6 +36,31 @@ cd /path/to/slambench/
 ./build/bin/slambench -i ./datasets/ICL_NUIM/living_room_traj2_loop.slam -load /deps/orbslam3/lib/liborbslam3-original-library.so --gui true
 ```
 use `docker rm orbslam3` `docker rmi orbslam3-deps` `docker volume rm orbslam3-vol` `docker system prune` to clean the memory.
+
+# Full Procedures
+```
+git clone --branch algorithm_volume https://github.com/nikolaradulov/slambench.git slambench
+```
+```
+cd slambench && make eigen3 && make flann && make pangolin && make pcl && make slambench
+```
+```
+make datasets/ICL_NUIM/living_room_traj2_loop.slam
+```
+```
+./alg_volume.sh orbslam3
+```
+```
+sudo docker cp orbslam3:/deps/orbslam3/ /deps/orbslam3/
+```
+You can mont the volume orbslam3-vol into your host machine, but `docker cp` is the easiest way, and everything you need for algorithm is in /deps/orbslam3/
+```
+cd /path/to/slambench
+```
+```
+./build/bin/slambench -i ./datasets/ICL_NUIM/living_room_traj2_loop.slam -load /deps/orbslam3/lib/liborbslam3-original-library.so --gui true
+```
+
 # Source code of related algorithms
 All of these are modified in order to be used by corresponding dockerfile, you CANNOT complie them using normal `cmake ..` and `make`. For example, I comment out the `find_package(Eigen3)`, and specify `EIGEN3_INCLUDE_DIR` explicitly using `-DEIGEN3_INCLUDE_DIR=/path/to/.../` because all deps of the algorithm are installed at particular location.
 <br><br>
