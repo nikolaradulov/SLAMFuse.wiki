@@ -4,6 +4,7 @@ NOTE: This article might be subject to further revisions
 We assume that all the dependencies needed are installed and that the main container is present on the host machine. For this refer back to [Installation Guide](https://github.com/nikolaradulov/slambench/wiki/Container-SLAMBench-for-WSL).
 ## The starter.py wrapper
 Using SLAMBench with GUI from within the container is dependent on the operating system of the host. To make matters simple for the user the starter.py program exists. This is essentially a wrapper that sets the required variables and command line for using the application. It's used to create volumes for the datasets, install the distribution for SLAMBench and run benchmarking. 
+
 ```
 nrad@LAPTOP-0R48DLRK:~/slambench$ python3 starter.py  -h
 usage: starter.py [-h] {run,build,dataset} ...
@@ -19,6 +20,7 @@ positional arguments:
 optional arguments:
   -h, --help           show this help message and exit
 ```
+
 ## Creating dataset volumes 
 
 Slambench can't use datasets out of the box but luckily  tools have been provided to make life easier, in order for you to prepare the datasets you wish in the required format.
@@ -331,6 +333,7 @@ optional arguments:
 This assumes that you already have the algorithm volume built. If not please see the page [here](https://github.com/nikolaradulov/slambench/wiki/Volume-for-Algorithm). For running any benchmark you will need to also have a dataset volume ready. See above for instructions.
 
 There are 4 main modes in which a benchmark can be run with the docker. 
+
 ```
 nrad@LAPTOP-0R48DLRK:~/slambench$ python3 starter.py run -h
 usage: starter.py run [-h] [-dv DATASET_VOLUME] [-d DATASET] [-a [ALGORITHM [ALGORITHM ...]]] -t {cli,gui,interactive-cli,interactive-gui} [-s SAVE_CONFIG] [slamopt [slamopt ...]]
@@ -349,7 +352,7 @@ optional arguments:
   -t {cli,gui,interactive-cli,interactive-gui}, --type {cli,gui,interactive-cli,interactive-gui}
   -s SAVE_CONFIG, --save_config SAVE_CONFIG
                         Save current configuration to config file
-'''
+```
 These are 
 * cli = run a simple benchmark with with just command-line output
 * gui = run a benchmark with the visualiser
@@ -363,8 +366,8 @@ These are
 
 * complete instruction for running lsdslam on the indoor_forward_3_snapdragon_with_gt dataset with visualisation is :
 
-`python3 starter.py run -t gui  -dv FDRAGON -d indoor_forward_3_snapdragon_with_gt.slam -a lsdslam/liblsdslam-cpp-library.so'
+` python3 starter.py run -t gui  -dv FDRAGON -d indoor_forward_3_snapdragon_with_gt.slam -a lsdslam/liblsdslam-cpp-library.so `
 
 * SLAMBench can take extra arguments on runtime. Going forward the plan is for those to be loaded from config-files. Currently the arguments can be passed at the end of the starter.py command , after the _--_ specifiers. 
-`python3 starter.py run -t gui  -dv FDRAGON -d indoor_forward_3_snapdragon_with_gt.slam -a lsdslam/liblsdslam-cpp-library.so -- --log-file log.txt'
+` python3 starter.py run -t gui  -dv FDRAGON -d indoor_forward_3_snapdragon_with_gt.slam -a lsdslam/liblsdslam-cpp-library.so -- --log-file log.txt '
 
