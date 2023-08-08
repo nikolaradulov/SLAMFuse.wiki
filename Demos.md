@@ -306,3 +306,25 @@ For details, please visit: https://lifelong-robotic-vision.github.io/dataset/sce
          Use the use_rosbag option to build a dataset from a ROS bag:
          make ./datasets/TUM/freiburg1/rgbd_dataset_freiburg1_xyz.slam use_rosbag
 ```
+
+Creating a volume is simple: select the dataset mode and then using the _-d_ flag specify the dataset to be built from the list. Using the _-v_ flag specify the name of the volume.
+```
+nrad@LAPTOP-0R48DLRK:~/slambench$ python3 starter.py dataset -h
+usage: starter.py dataset [-h] -t {list,make} [-v VOLUME_NAME] [-d DATASET]
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -t {list,make}, --type {list,make}
+  -v VOLUME_NAME, --volume_name VOLUME_NAME
+                        Specify the volume name.
+  -d DATASET, --dataset DATASET
+                        Specify the dataset.
+```
+
+###Example 1
+1. I want to build the _indoor\_forward\_3\_snapdragon\_with\_gt_ in a volume named FDRAGON. 
+2. I can execute `python3 starter.py dataset -t list` in order to see the exact name of the dataset that needs to be passed. I find the line ` make ./datasets/UZHFPV/indoor_45_3_snapdragon.slam`. The name of the dataset is the portion after the make command, namely `./datasets/UZHFPV/indoor_45_3_snapdragon.slam`
+3. Now all I have to do is execute the command `python3 starter.py dataset -t make -d  ./datasets/UZHFPV/indoor_45_3_snapdragon.slam -v FDRAGON`
+4. You should now be able to see the volume within docker, containing all the needed data for running.
+
+
