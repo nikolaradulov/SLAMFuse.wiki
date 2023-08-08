@@ -53,10 +53,11 @@ cd /path/to/slambench/script
 ```
 ./alg_volume.sh orbslam3
 ```
+After it, you would have IMAGE: orbslam3-deps, CONTAINER: orbslam3, VOLUME: orbslam3-vol
 ```
 sudo docker cp orbslam3:/deps/orbslam3/ /deps/orbslam3/
 ```
-You can mont the volume orbslam3-vol into your host machine, but `docker cp` is the easiest way, and everything you need for algorithm is in /deps/orbslam3/
+You can mont the volume `orbslam3-vol` into your host machine, but `docker cp` is the easiest way, and everything you need for algorithm is in `/deps/orbslam3/`
 ```
 cd /path/to/slambench
 ```
