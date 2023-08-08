@@ -321,10 +321,12 @@ optional arguments:
                         Specify the dataset.
 ```
 
-###Example 1
+### Example 1
 1. I want to build the _indoor\_forward\_3\_snapdragon\_with\_gt_ in a volume named FDRAGON. 
 2. I can execute `python3 starter.py dataset -t list` in order to see the exact name of the dataset that needs to be passed. I find the line ` make ./datasets/UZHFPV/indoor_45_3_snapdragon.slam`. The name of the dataset is the portion after the make command, namely `./datasets/UZHFPV/indoor_45_3_snapdragon.slam`
 3. Now all I have to do is execute the command `python3 starter.py dataset -t make -d  ./datasets/UZHFPV/indoor_45_3_snapdragon.slam -v FDRAGON`
 4. You should now be able to see the volume within docker, containing all the needed data for running.
 
+## Running an algorithm 
+This assumes that you already have the algorithm volume built. If not please see the page [here](https://github.com/nikolaradulov/slambench/wiki/Container-SLAMBench-for-WSL)
 
