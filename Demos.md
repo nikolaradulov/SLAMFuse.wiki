@@ -328,5 +328,43 @@ optional arguments:
 4. You should now be able to see the volume within docker, containing all the needed data for running.
 
 ## Running an algorithm 
-This assumes that you already have the algorithm volume built. If not please see the page [here](https://github.com/nikolaradulov/slambench/wiki/Container-SLAMBench-for-WSL)
+This assumes that you already have the algorithm volume built. If not please see the page [here](https://github.com/nikolaradulov/slambench/wiki/Volume-for-Algorithm). For running any benchmark you will need to also have a dataset volume ready. See above for instructions.
+
+There are 4 main modes in which a benchmark can be run with the docker. 
+```
+nrad@LAPTOP-0R48DLRK:~/slambench$ python3 starter.py run -h
+usage: starter.py run [-h] [-dv DATASET_VOLUME] [-d DATASET] [-a [ALGORITHM [ALGORITHM ...]]] -t {cli,gui,interactive-cli,interactive-gui} [-s SAVE_CONFIG] [slamopt [slamopt ...]]
+
+positional arguments:
+  slamopt
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -dv DATASET_VOLUME, --dataset_volume DATASET_VOLUME
+                        Specify the volume to be mounted for the dataset.
+  -d DATASET, --dataset DATASET
+                        Specify the dataset file to be used
+  -a [ALGORITHM [ALGORITHM ...]], --algorithm [ALGORITHM [ALGORITHM ...]]
+                        Specify algorithms to be used. Must be of the form <algorithm_name>/<library_name>. Refer to the wiki for more information.
+  -t {cli,gui,interactive-cli,interactive-gui}, --type {cli,gui,interactive-cli,interactive-gui}
+  -s SAVE_CONFIG, --save_config SAVE_CONFIG
+                        Save current configuration to config file
+'''
+These are 
+* cli = run a simple benchmark with with just command-line output
+* gui = run a benchmark with the visualiser
+* interactive-cli = lets you interact within the container environment. only command-line output
+* interactive-gui = lets you interact within the container environment. GUI output enabled through X-windows. 
+
+### Example 2
+* When running an algorithm the full path does not need to be specified. For example if I wish to use the dataset we have constructed earlier all i have to specify is the volume and  name of the dataset as follows: ` -dv FDRAGON -d indoor_forward_3_snapdragon_with_gt.slam `
+
+*  Specifying algorithms is easier. When a volume for an algorithm is build, the name of the volume follows the following standard : <alg_name>-vol. As such when we specify an algorithm we specify it as a path of the form <alg_name>/<implementation_name>. For example if i want to run lsdslam , the cpp implementation i will pas `-a lsdslam/liblsdslam-cpp-library.so`
+
+* complete instruction for running lsdslam on the indoor_forward_3_snapdragon_with_gt dataset with visualisation is :
+
+`python3 starter.py run -t gui  -dv FDRAGON -d indoor_forward_3_snapdragon_with_gt.slam -a lsdslam/liblsdslam-cpp-library.so'
+
+* SLAMBench can take extra arguments on runtime. Going forward the plan is for those to be loaded from config-files. Currently the arguments can be passed at the end of the starter.py command , after the _--_ specifiers. 
+`python3 starter.py run -t gui  -dv FDRAGON -d indoor_forward_3_snapdragon_with_gt.slam -a lsdslam/liblsdslam-cpp-library.so -- --log-file log.txt'
 
