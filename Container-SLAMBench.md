@@ -3,7 +3,7 @@ We have tried to make our latest version of slambench as portable as possible. C
 **Docker** needs to be installed on the host machine. See installation instructions [here](https://docs.docker.com/engine/install/). For windows we recommend Docker Desktop. 
 
 # Installation
-The tool requires no installation per say. All you need is get the image and the associated Volumes. For the volumes see [Demos](https://github.com/nikolaradulov/slambench/wiki/Demos) and . 
+The tool requires no installation per say. All you need is get the image and the associated Volumes. For the volumes see [Demos](https://github.com/nikolaradulov/slambench/wiki/Demos) and [Volume for Algorithm](https://github.com/nikolaradulov/slambench/wiki/Volume-for-Algorithm) 
 The image can either be downloaded from Docker Hub or manually built. The **starter.py** script can handle this for you by simply executing:
 `python3 starter.py install`. 
 It will first try to download the image and if that fails it will build it from scratch. If the script is not run from within the _slambench_ folder it will clone it in the location it was run from in order to build the image. For more information on starter.py see: [Demos](https://github.com/nikolaradulov/slambench/wiki/Demos)
