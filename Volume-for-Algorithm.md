@@ -88,3 +88,11 @@ Open-VINS
 ```
 git clone --branch rpng-master https://github.com/yuhaozhang7/open_vins.git openvins
 ```
+A-LOAM
+```
+git clone --branch slambench https://github.com/yuhaozhang7/oh_my_loam.git aloam
+```
+LeGO-LOAM
+```
+git clone --branch slambench https://github.com/yuhaozhang7/LeGO-LOAM.git legoloam
+```
