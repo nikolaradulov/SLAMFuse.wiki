@@ -23,7 +23,7 @@ Use script:
 cd path/to/slambench/script
 ```
 ```
-./alg_volume.sh orbslam3
+./algorithm-vol.sh orbslam3
 ```
 if you do not have slambench container, then create a directory `/deps/` at root
 ```
