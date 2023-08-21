@@ -69,7 +69,7 @@ For some algorithms, like `aloam` and `legoloam`, you will have extra `configs` 
 ```
 sudo nano /deps/[algorithm-name]/configs/configs.yaml
 ```
-use **Ctrl + O** then **Return** to save the file. **Ctrl + X** to exit Nano.
+Use **Ctrl + O** then **Return** to save the file. Use **Ctrl + X** to exit Nano.
 
 ## 3.5 Run the algorithm
 ```
