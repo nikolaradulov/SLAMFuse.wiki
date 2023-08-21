@@ -12,7 +12,7 @@ $ curl -fsSL https://get.docker.com -o get-docker.sh
 $ sudo sh get-docker.sh
 $ sudo service docker start
 ```
-<!-- ==============================================Generate Algorithm Volume========================================================= -->
+<!-- ==============================================Algorithm Volume========================================================= -->
 # 2 Generate Algorithm Volume
 ```
 $ git clone https://github.com/nikolaradulov/slambench.git slambench
@@ -26,7 +26,8 @@ Now you have
 * **Docker CONTAINER:** [algorithm name]
 * **Docker VOLUME:** [algorithm name]-vol
 
-**(OPTIONAL) If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
+# 3 (OPTIONAL) Build SLAMBench without Docker
+**If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
 <br><br>
 **Build SLAMBench:**
 ```
