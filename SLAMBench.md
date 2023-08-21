@@ -44,7 +44,7 @@ $ make slambench
 ```
 $ make ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam
 ```
-**Copy the dependencies** from Contatiner OR mont the Volume
+**Copy algorithm dependencies and libraries** from Algorithm Container OR mont the Volume
 ```
 $ sudo mkdir /deps
 $ sudo docker cp [algorithm name]:/deps/[algorithm name] /deps/[algorithm name]
