@@ -19,7 +19,7 @@ $ sudo service docker start
 ```
 $ git clone https://github.com/nikolaradulov/slambench.git slambench
 $ cd ./slambench/scripts
-$ ./algorithm-sh [algorithm name]
+$ ./algorithm-vol.sh [algorithm name]
 ```
 Replace [algorithm name] by `kfusion`, `lsdslam`, `orbslam2`, `orbslam3`, `openvins`, `aloam`, `legoloam`
 <br>
