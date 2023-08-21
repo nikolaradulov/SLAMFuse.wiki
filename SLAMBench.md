@@ -1,4 +1,4 @@
-<!-- ============================================================================================================== -->
+<!-- ==================================================Prerequisites============================================================ -->
 # 1 Prerequisites
 ## 1.1 Recommended System:
 * Linux distribution
@@ -12,7 +12,7 @@ $ curl -fsSL https://get.docker.com -o get-docker.sh
 $ sudo sh get-docker.sh
 $ sudo service docker start
 ```
-<!-- ============================================================================================================== -->
+<!-- ==============================================Generate Algorithm Volume========================================================= -->
 # 2 Generate Algorithm Volume
 ```
 $ git clone https://github.com/nikolaradulov/slambench.git slambench
@@ -26,8 +26,8 @@ Now you have
 * **Docker CONTAINER:** [algorithm name]
 * **Docker VOLUME:** [algorithm name]-vol
 
-**If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead. <br>
-
+**If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
+<br>
 Build SLAMBench:
 ```
 $ cd /path/to/slambench
@@ -39,8 +39,21 @@ $ make pcl
 $ make opencv
 $ make slambench
 ```
-
 Build Dataset
 ```
 $ make ./datasets/ICL_NUIM/living_room_traj2_loop.slam
+```
+Copy the dependencies from Contatiner OR mont the Volume
+```
+sudo mkdir /deps
+sudo docker cp [algorithm name]:/deps/[algorithm name] /deps/[algorithm name]
+```
+The first [algorithm name] specifies the container name. After these instructions, you will have:
+```
+├── deps
+│   ├── [algorithm name]
+│   |   ├── wrapper
+│   |   ├── lib      # this directory contains the libraries of the algorithm that needed by SLAMBench (ie. legoloam-original-library.so)
+│   |   ├── [dep 1]
+│   |   ├── [dep 2]
 ```
