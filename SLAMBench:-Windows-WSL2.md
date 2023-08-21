@@ -13,3 +13,4 @@ $ Expand-Archive .\Ubuntu.zip -Verbose
 $ cd .\Ubuntu\
 $ .\ubuntu2004.exe
 ```
+use `wsl -l -v` to make sure you have installed Ubuntu-20.04 with version 2
