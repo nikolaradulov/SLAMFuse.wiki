@@ -64,7 +64,7 @@ After these instructions, you will have:
 │   |   ├── [dep 2]
 ```
 **Do not copy the deps to other directories**, otherwise some files cannot be found at runtime. <br>
-If images takes too much memory, use `docker rm [algorithm name]`, `docker volume rm [algorithm name]`, `docker rmi [algorithm name]-img` and `docker system prune` to free memory.
+**Hints:** If images takes too much memory, use `docker rm [algorithm name]`, `docker volume rm [algorithm name]`, `docker rmi [algorithm name]-img` and `docker system prune` to free memory.
 ## 3.4 Modify configuration file (OPTIONAL)
 For some algorithms, like `aloam` and `legoloam`, you will have extra `configs` directory which contains `configs.yaml`. It allows user to customize the configuration for different dataset without re-compile the algorithm. To modify it:
 ```
