@@ -33,7 +33,7 @@ Now you have:
 # 3. Build SLAMBench without Docker (OPTIONAL) 
 **If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
 <br><br>
-**Build SLAMBench:**
+## 3.1 Build SLAMBench
 ```
 $ cd /path/to/slambench
 $ sudo apt-get -y install libvtk6.3 libvtk6-dev unzip libflann-dev wget mercurial git gcc g++ cmake python-numpy freeglut3 freeglut3-dev libglew-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libxmu-dev libxi-dev libboost-all-dev cvs libgoogle-glog-dev libatlas-base-dev gfortran gtk2.0 libgtk2.0-dev libyaml-dev build-essential libyaml-cpp-dev
@@ -44,11 +44,11 @@ $ make pcl
 $ make opencv
 $ make slambench
 ```
-**Build Dataset:**
+## 3.2 Build Dataset
 ```
 $ make ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam
 ```
-**Copy algorithm dependencies and libraries** from Algorithm Container OR mont the Volume:
+## 3.3 Copy Dependencies and Libraries
 ```
 $ sudo mkdir /deps
 $ sudo docker cp [algorithm name]:/deps/[algorithm name]/ /deps/[algorithm name]/
@@ -64,13 +64,14 @@ After these instructions, you will have:
 │   |   ├── [dep 2]
 ```
 **Do not copy the deps to other directories**, otherwise some files cannot be found at runtime.
+## 3.4 Modify configuration file (OPTIONAL)
 For some algorithms, like `aloam` and `legoloam`, you will have extra `configs` directory which contains `configs.yaml`. It allows use customize the configuration for different dataset without recomplie the algorithm. To modify it:
 ```
 sudo nano /deps/[algorithm-name]/configs/configs.yaml
 ```
 use **Ctrl + O** then **Return** to save the file. **Ctrl + X** to exit Nano.
 
-**Run the algorithm:**
+## 3.5 Run the algorithm
 ```
 ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/legoloam/lib/liblegoloam-original-library.so --gui true
 ```
