@@ -12,6 +12,8 @@ $ curl -fsSL https://get.docker.com -o get-docker.sh
 $ sudo sh get-docker.sh
 $ sudo service docker start
 ```
+
+
 <!-- ==============================================Algorithm Volume========================================================= -->
 # 2 Generate Algorithm Volume
 ```
@@ -26,6 +28,8 @@ Now you have
 * **Docker CONTAINER:** [algorithm name]
 * **Docker VOLUME:** [algorithm name]-vol
 
+
+<!-- ==============================================Build SLAMBench without Docker (OPTIONAL)========================================================= -->
 # 3 Build SLAMBench without Docker (OPTIONAL) 
 **If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
 <br><br>
@@ -63,3 +67,5 @@ After these instructions, you will have:
 ```
 ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/legoloam/lib/liblegoloam-original-library.so --gui true
 ```
+
+<!-- ==============================================Modify the Algorithm========================================================= -->
