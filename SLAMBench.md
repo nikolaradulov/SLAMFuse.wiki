@@ -5,7 +5,7 @@
 
 ## 1.2 Docker
 Install [Docker Engine](https://docs.docker.com/engine/install/) <br>
-If you are using Windows10 WSL2, you can either install [Docker Desktop](https://docs.docker.com/desktop/install/windows-install/) or use Linux way:
+If you are using Windows10 WSL2, you can either install [Docker Desktop](https://docs.docker.com/desktop/install/windows-install/) or run following command:
 ```
 $ curl -fsSL https://get.docker.com -o get-docker.sh
 $ sudo sh get-docker.sh
