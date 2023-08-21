@@ -3,3 +3,5 @@
 2. Restart your computer
 3. Open the **PowerShell**
 4. ```
+$ wsl --update
+$ wsl --set-default-version 2```
