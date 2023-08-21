@@ -1,5 +1,5 @@
 <!-- ==================================================Prerequisites============================================================ -->
-# 1 Prerequisites
+# 1. Prerequisites
 ## 1.1 Recommended System:
 * Linux distribution
 * [Windows WSL2](https://github.com/nikolaradulov/slambench/wiki/SLAMBench:-Windows-WSL2)
@@ -15,7 +15,7 @@ $ sudo service docker start
 
 
 <!-- ==============================================Algorithm Volume========================================================= -->
-# 2 Generate Algorithm Volume
+# 2. Generate Algorithm Volume
 ```
 $ git clone https://github.com/nikolaradulov/slambench.git slambench
 $ cd ./slambench/scripts
@@ -30,7 +30,7 @@ Now you have
 
 
 <!-- ==============================================Build SLAMBench without Docker (OPTIONAL)========================================================= -->
-# 3 Build SLAMBench without Docker (OPTIONAL) 
+# 3. Build SLAMBench without Docker (OPTIONAL) 
 **If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
 <br><br>
 **Build SLAMBench:**
