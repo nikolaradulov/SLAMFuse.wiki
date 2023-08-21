@@ -54,7 +54,7 @@ After these instructions, you will have:
 ├── deps
 │   ├── [algorithm name]
 │   |   ├── wrapper
-│   |   ├── lib      # this directory contains the libraries of the algorithm that needed by SLAMBench (ie. legoloam-original-library.so)
+│   |   ├── lib      # this directory contains libraries of the algorithm that are needed by SLAMBench (ie. legoloam-original-library.so)
 │   |   ├── [dep 1]
 │   |   ├── [dep 2]
 ```
