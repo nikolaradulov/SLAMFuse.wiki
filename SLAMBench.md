@@ -26,7 +26,7 @@ Now you have
 * **Docker CONTAINER:** [algorithm name]
 * **Docker VOLUME:** [algorithm name]-vol
 
-**if you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead. <br>
+**If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead. <br>
 
 Build SLAMBench:
 ```
@@ -36,6 +36,7 @@ $ make eigen3
 $ make flann
 $ make pangolin
 $ make pcl
+$ make opencv
 $ make slambench
 ```
 
