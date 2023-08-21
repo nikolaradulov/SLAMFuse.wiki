@@ -65,7 +65,7 @@ After these instructions, you will have:
 ```
 **Do not copy the deps to other directories**, otherwise some files cannot be found at runtime.
 ## 3.4 Modify configuration file (OPTIONAL)
-For some algorithms, like `aloam` and `legoloam`, you will have extra `configs` directory which contains `configs.yaml`. It allows use customize the configuration for different dataset without recomplie the algorithm. To modify it:
+For some algorithms, like `aloam` and `legoloam`, you will have extra `configs` directory which contains `configs.yaml`. It allows user to customize the configuration for different dataset without re-compile the algorithm. To modify it:
 ```
 sudo nano /deps/[algorithm-name]/configs/configs.yaml
 ```
