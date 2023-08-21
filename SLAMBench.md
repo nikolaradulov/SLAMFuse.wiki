@@ -14,3 +14,10 @@ $ sudo service docker start
 ```
 <!-- ============================================================================================================== -->
 # 2 Generate Algorithm Volume
+```
+$ git clone https://github.com/nikolaradulov/slambench.git slambench
+$ cd ./slambench/scripts
+$ ./algorithm-sh [algorithm name]
+```
+Replace [algorithm name] by `kfusion`, `lsdslam`, `orbslam2`, `orbslam3`, `openvins`, `aloam`, `legoloam`
+Now you have **Docker IMAGE**: [algorithm name]-deps, **Docker CONTAINER**: [algorithm name], **Docker VOLUME**: [algorithm name]-vol
