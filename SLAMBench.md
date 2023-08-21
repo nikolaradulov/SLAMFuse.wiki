@@ -2,7 +2,7 @@
 # 1. Prerequisites
 ## 1.1 Recommended System:
 * Linux distribution.
-* [Windows WSL2](https://github.com/nikolaradulov/slambench/wiki/SLAMBench:-Windows-WSL2).
+* [Windows WSL2](https://github.com/nikolaradulov/slambench/wiki/SLAMBench:-Windows-WSL2).  # NEED TO CHANGE THE LINK IF MOVES TO PAMELA-PROJECT
 
 ## 1.2 Docker
 Install [Docker Engine](https://docs.docker.com/engine/install/). <br>
@@ -17,7 +17,7 @@ $ sudo service docker start
 <!-- ==============================================Algorithm Volume========================================================= -->
 # 2. Generate Algorithm Volume
 ```
-$ git clone https://github.com/nikolaradulov/slambench.git slambench
+$ git clone https://github.com/nikolaradulov/slambench.git slambench # NEED TO CHANGE THE LINK IF MOVES TO PAMELA-PROJECT
 $ cd ./slambench/scripts
 $ ./algorithm-vol.sh [algorithm name]
 ```
