@@ -47,7 +47,7 @@ $ make ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam
 **Copy algorithm dependencies and libraries** from Algorithm Container OR mont the Volume
 ```
 $ sudo mkdir /deps
-$ sudo docker cp [algorithm name]:/deps/[algorithm name] /deps/[algorithm name]
+$ sudo docker cp [algorithm name]:/deps/[algorithm name]/ /deps/[algorithm name]/
 ```
 The first [algorithm name] specifies the container name. <br>
 After these instructions, you will have:
