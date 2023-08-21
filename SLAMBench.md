@@ -28,7 +28,7 @@ Now you have
 
 **If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
 <br>
-Build SLAMBench:
+**Build SLAMBench:**
 ```
 $ cd /path/to/slambench
 $ sudo apt-get -y install libvtk6.3 libvtk6-dev unzip libflann-dev wget mercurial git gcc g++ cmake python-numpy freeglut3 freeglut3-dev libglew-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libxmu-dev libxi-dev libboost-all-dev cvs libgoogle-glog-dev libatlas-base-dev gfortran gtk2.0 libgtk2.0-dev libyaml-dev build-essential libyaml-cpp-dev
@@ -39,11 +39,11 @@ $ make pcl
 $ make opencv
 $ make slambench
 ```
-Build Dataset
+**Build Dataset**
 ```
 $ make ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam
 ```
-Copy the dependencies from Contatiner OR mont the Volume
+**Copy the dependencies** from Contatiner OR mont the Volume
 ```
 sudo mkdir /deps
 sudo docker cp [algorithm name]:/deps/[algorithm name] /deps/[algorithm name]
