@@ -26,7 +26,8 @@ Now you have
 * **Docker CONTAINER:** [algorithm name]
 * **Docker VOLUME:** [algorithm name]-vol
 
-**if you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
+**if you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead. <br>
+
 Build SLAMBench:
 ```
 $ cd /path/to/slambench
@@ -37,6 +38,7 @@ $ make pangolin
 $ make pcl
 $ make slambench
 ```
+
 Build Dataset
 ```
 $ make ./datasets/ICL_NUIM/living_room_traj2_loop.slam
