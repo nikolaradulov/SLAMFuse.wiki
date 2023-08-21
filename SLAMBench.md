@@ -48,7 +48,8 @@ Copy the dependencies from Contatiner OR mont the Volume
 sudo mkdir /deps
 sudo docker cp [algorithm name]:/deps/[algorithm name] /deps/[algorithm name]
 ```
-The first [algorithm name] specifies the container name. After these instructions, you will have:
+The first [algorithm name] specifies the container name. <br>
+After these instructions, you will have:
 ```
 ├── deps
 │   ├── [algorithm name]
