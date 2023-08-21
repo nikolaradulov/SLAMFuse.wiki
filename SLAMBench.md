@@ -63,6 +63,13 @@ After these instructions, you will have:
 │   |   ├── [dep 1]
 │   |   ├── [dep 2]
 ```
+**Do not copy the deps to other directories**, otherwise some files cannot be found at runtime.
+For some algorithms, like `aloam` and `legoloam`, you will have extra `configs` directory which contains `configs.yaml`. It allows use customize the configuration for different dataset without recomplie the algorithm. To modify it:
+```
+sudo nano /deps/[algorithm-name]/configs/configs.yaml
+```
+use **Ctrl + O** then **Return** to save the file. **Ctrl + X** to exit Nano.
+
 **Run the algorithm:**
 ```
 ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/legoloam/lib/liblegoloam-original-library.so --gui true
