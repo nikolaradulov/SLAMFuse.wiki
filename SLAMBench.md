@@ -41,7 +41,7 @@ $ make slambench
 ```
 Build Dataset
 ```
-$ make ./datasets/ICL_NUIM/living_room_traj2_loop.slam
+$ make ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam
 ```
 Copy the dependencies from Contatiner OR mont the Volume
 ```
@@ -54,7 +54,7 @@ After these instructions, you will have:
 ├── deps
 │   ├── [algorithm name]
 │   |   ├── wrapper
-│   |   ├── lib      # this directory contains libraries of the algorithm that are needed by SLAMBench (ie. legoloam-original-library.so)
+│   |   ├── lib      # this directory contains libraries of the algorithm that are needed by SLAMBench (ie. liblegoloam-original-library.so)
 │   |   ├── [dep 1]
 │   |   ├── [dep 2]
 ```
