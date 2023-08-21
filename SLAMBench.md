@@ -32,7 +32,7 @@ Now you have:
 <!-- ==============================================Build SLAMBench without Docker (OPTIONAL)========================================================= -->
 # 3. Build SLAMBench without Docker (OPTIONAL) 
 **If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
-<br><br>
+
 ## 3.1 Build SLAMBench
 ```
 $ cd /path/to/slambench
