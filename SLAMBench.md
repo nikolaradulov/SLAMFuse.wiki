@@ -1,9 +1,9 @@
-# System
-Recommended:
+# Prerequisites
+## Recommended System:
 * Linux distribution
 * Windows WSL2
 
-# Docker
+## Docker
 Install [Docker Engine](https://docs.docker.com/engine/install/)
 If you are using Windows10 WSL2, you can either install [Docker Desktop](https://docs.docker.com/desktop/install/windows-install/) or use Linux way:
 ```
