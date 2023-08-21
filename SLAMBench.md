@@ -26,7 +26,7 @@ Now you have
 * **Docker CONTAINER:** [algorithm name]
 * **Docker VOLUME:** [algorithm name]-vol
 
-# 3 (OPTIONAL) Build SLAMBench without Docker
+# 3 Build SLAMBench without Docker (OPTIONAL) 
 **If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
 <br><br>
 **Build SLAMBench:**
