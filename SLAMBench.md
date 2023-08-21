@@ -1,7 +1,7 @@
 # 1 Prerequisites
 ## 1.1 Recommended System:
 * Linux distribution
-* Windows WSL2
+* [Windows WSL2](https://github.com/nikolaradulov/slambench/wiki/SLAMBench:-Windows-WSL2)
 
 ## 1.2 Docker
 Install [Docker Engine](https://docs.docker.com/engine/install/) <br>
