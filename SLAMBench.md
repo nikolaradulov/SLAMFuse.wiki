@@ -45,8 +45,8 @@ $ make ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam
 ```
 **Copy the dependencies** from Contatiner OR mont the Volume
 ```
-sudo mkdir /deps
-sudo docker cp [algorithm name]:/deps/[algorithm name] /deps/[algorithm name]
+$ sudo mkdir /deps
+$ sudo docker cp [algorithm name]:/deps/[algorithm name] /deps/[algorithm name]
 ```
 The first [algorithm name] specifies the container name. <br>
 After these instructions, you will have:
@@ -57,4 +57,8 @@ After these instructions, you will have:
 │   |   ├── lib      # this directory contains libraries of the algorithm that are needed by SLAMBench (ie. liblegoloam-original-library.so)
 │   |   ├── [dep 1]
 │   |   ├── [dep 2]
+```
+**Run the algorithm**
+```
+./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/legoloam/lib/liblegoloam-original-library.so
 ```
