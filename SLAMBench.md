@@ -67,7 +67,7 @@ After these instructions, you will have:
 ## 3.4 Modify configuration file (OPTIONAL)
 For some algorithms, like `aloam` and `legoloam`, you will have extra `configs` directory which contains `configs.yaml`. It allows user to customize the configuration for different dataset without re-compile the algorithm. To modify it:
 ```
-$ sudo nano /deps/[algorithm-name]/configs/configs.yaml
+$ sudo nano /deps/[algorithm name]/configs/configs.yaml
 ```
 Use **Ctrl + O** then **Enter** to save the file. Use **Ctrl + X** to exit Nano.
 
