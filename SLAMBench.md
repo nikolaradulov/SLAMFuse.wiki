@@ -27,6 +27,7 @@ Now you have:
 * **Docker IMAGE:** [algorithm name]-img
 * **Docker CONTAINER:** [algorithm name]
 * **Docker VOLUME:** [algorithm name]-vol
+
 The `[algorithm name]-vol` contains all the necessary components for  evaluating algorithm on SLAMBench.
 
 <!-- ==============================================Build SLAMBench without Docker (OPTIONAL)========================================================= -->
