@@ -54,7 +54,8 @@ $ make ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam
 $ sudo mkdir /deps
 $ sudo docker cp [algorithm name]:/deps/[algorithm name]/ /deps/[algorithm name]/
 ```
-The first [algorithm name] specifies the container name. <br>
+The first `[algorithm name]` specifies the container name. <br>
+The last `/deps/[algorithm name]/` specifies the destination of copy, you can replace it with you customized path. <br>
 After these instructions, you will have:
 ```
 ├── deps
