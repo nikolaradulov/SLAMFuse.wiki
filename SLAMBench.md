@@ -11,7 +11,7 @@ If you are using Windows10 WSL2, you can EITHER install [Docker Desktop](https:/
 $ curl -fsSL https://get.docker.com -o get-docker.sh
 $ sudo sh get-docker.sh
 $ sudo service docker start
-$ sudo chmod 666 /var/run/docker.sock
+$ sudo chmod 777 /var/run/docker.sock
 ```
 
 
