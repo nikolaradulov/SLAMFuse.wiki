@@ -17,6 +17,7 @@ $ sudo service docker start
 <!-- ==============================================Algorithm Volume========================================================= -->
 # 2. Generate Algorithm Volume
 ```
+$ sudo apt-get install git
 $ git clone https://github.com/nikolaradulov/slambench.git slambench # NEED TO CHANGE THE LINK IF MOVES TO PAMELA-PROJECT
 $ cd ./slambench/scripts
 $ ./algorithm-vol.sh [algorithm name]
@@ -36,8 +37,8 @@ The `[algorithm name]-vol` contains all the necessary components for  evaluating
 
 ## 3.1 Build SLAMBench
 ```
-$ cd /path/to/slambench
 $ sudo apt-get -y install libvtk6.3 libvtk6-dev unzip libflann-dev wget mercurial git gcc g++ cmake python-numpy freeglut3 freeglut3-dev libglew-dev libglu1-mesa libglu1-mesa-dev libgl1-mesa-glx libgl1-mesa-dev libxmu-dev libxi-dev libboost-all-dev cvs libgoogle-glog-dev libatlas-base-dev gfortran gtk2.0 libgtk2.0-dev libyaml-dev build-essential libyaml-cpp-dev
+$ cd /path/to/slambench
 $ make eigen3
 $ make flann
 $ make pangolin
