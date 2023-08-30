@@ -93,6 +93,9 @@ $ ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_dri
 ```
 ## Visualize results
 ```
+$ sudo apt-get install python3-pip
+$ pip install matplotlib
+$ pip install scipy
 $ python3 ./scripts/visualize.py -gt ./results/groundtruth/KITTI_07.txt -a ./results/log_files/LeGO-LOAM_KITTI_07.txt ./results/log_files/A-LOAM_KITTI_07.txt -o ./results/exp1/ -plt
 ```
 `-gt`: specify the file of groundtruth you saved **(optional)** <br>
