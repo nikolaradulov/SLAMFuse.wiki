@@ -84,4 +84,19 @@ $ ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_dri
 ```
 Add `-h` or `--help` to list parameters, for example, you can use `-configs` or `--configuration` to specify the path to your own configuration file in A-LOAM and LeGO-LOAM.
 
-<!-- ==============================================Modify the Algorithm========================================================= -->
+<!-- ==============================================Visualization========================================================= -->
+# Visualize Experiment Results
+## Save results
+To save the result you would need `--log-file [filename]` and `--save-groundtruth [filename]` , for exmaple, `--log-file ./results/log_files/LeGO-LOAM_KITTI_07.txt --save-groundtruth ./results/groundtruth/KITTI_07.txt`, you need a `_` in the log filename, as the string before the first `_` will be used as a label in visualization.
+```
+$ ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/legoloam/lib/liblegoloam-original-library.so --gui true --log-file ./results/log_files/LeGO-LOAM_KITTI_07.txt --save-groundtruth ./results/groundtruth/KITTI_07.txt
+```
+## Visualize results
+```
+$ python3 ./scripts/visualize.py -gt ./results/groundtruth/KITTI_07.txt -a ./results/log_files/LeGO-LOAM_KITTI_07.txt ./results/log_files/A-LOAM_KITTI_07.txt -o ./results/exp1/ -plt
+```
+`-gt`: specify the file of groundtruth you saved (optional) <br>
+`-a`: specify log files of algorithms (required) <br>
+`-o`: specify output folder (required if `-plt` is not enabled) <br>
+`-plt`: plot the figure or not (required if `-o` is not enabled) <br>
+
