@@ -55,7 +55,7 @@ then follows the instructions after section 3.5 to run the algorithms.
 
 <!-- ==============================================Build SLAMBench without Docker (OPTIONAL)========================================================= -->
 # 3. ___Build SLAMBench without Docker (OPTIONAL)___
-**If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
+**If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your local machine instead. However, you do need docker to build algorithms.
 
 ## 3.1 Build SLAMBench
 ```
