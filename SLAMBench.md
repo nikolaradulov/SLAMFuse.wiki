@@ -46,10 +46,11 @@ check `~/slambench/datasets/command.txt` for more details.
 ```
 $ python3 starter.py run -t gui -dv KITTI07 -d 2011_09_30_drive_0027_sync.slam -a floam/libfloam-original-library.so
 ```
-If you want to have more control of the filesystem, then you will need `-t interactive-gui`
+If you want to have more control of the filesystem, then you will need `-t interactive-gui`, it allows you to modify the configuration file, visualize results, and so on.
 ```
 $ python3 starter.py run -t interactive-gui -dv KITTI07 -d 2011_09_30_drive_0027_sync.slam -a floam/libfloam-original-library.so
 ```
+then follows the instructions after section 3.6 to run the algorithms.
 
 <!-- ==============================================Build SLAMBench without Docker (OPTIONAL)========================================================= -->
 # 3. Build SLAMBench without Docker (OPTIONAL) 
@@ -112,16 +113,16 @@ Add `-h` or `--help` to list parameters, for example, you can use `-configs` or 
 <!-- ==============================================Visualization========================================================= -->
 # Visualize Experiment Results
 ## Save results
-To save the result you would need `--log-file [filename]` or `-o [filename]` and `--save-groundtruth [filename]` or `-sgt [filename]` , for exmaple, `-o ./results/log_files/LeGO-LOAM_KITTI07.txt -sgt ./results/groundtruth/KITTI07.txt`, you need a `_` in the log filename, as the string before the first `_` will be used as a label in visualization.
+To save the result you would need `--log-file [filename]` or `-o [filename]` and `--save-groundtruth [filename]` or `-sgt [filename]` , for exmaple, `-o ./results/log_files/F-LOAM_KITTI07.txt -sgt ./results/groundtruth/KITTI07.txt`, you need a `_` in the log filename, as the string before the first `_` will be used as a label in visualization.
 ```
-$ ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/legoloam/lib/liblegoloam-original-library.so --gui true --log-file ./results/log_files/LeGO-LOAM_KITTI07.txt --save-groundtruth ./results/groundtruth/KITTI07.txt
+$ ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/floam/lib/libfloam-original-library.so --gui true --log-file ./results/log_files/F-LOAM_KITTI07.txt --save-groundtruth ./results/groundtruth/KITTI07.txt
 ```
 ## Visualize results
 ```
 $ sudo apt-get install python3-pip
 $ pip install matplotlib
 $ pip install scipy
-$ python3 ./scripts/visualize.py -gt ./results/groundtruth/KITTI07.txt -a ./results/log_files/LeGO-LOAM_KITTI07.txt ./results/log_files/A-LOAM_KITTI07.txt -o ./results/experiments/exp1/ -plt
+$ python3 ./scripts/visualize.py -gt ./results/groundtruth/KITTI07.txt -a ./results/log_files/F-LOAM_KITTI07.txt ./results/log_files/A-LOAM_KITTI07.txt -o ./results/experiments/exp1/ -plt
 ```
 `-gt`: specify the file of groundtruth you saved **(optional)** <br>
 `-a`: specify log files of algorithms **(required)** <br>
