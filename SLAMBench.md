@@ -15,7 +15,7 @@ $ sudo chmod 777 /var/run/docker.sock
 ```
 
 <!-- ==============================================Start with Docker========================================================= -->
-<br>
+<br><br>
 # 2. Start with Docker
 ## 2.1 Build SLAMBench
 ```
