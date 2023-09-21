@@ -23,7 +23,7 @@ $ git clone https://github.com/nikolaradulov/slambench.git slambench # NEED TO C
 $ cd ~/slambench/
 $ ./scripts/algorithm-vol.sh [algorithm name]
 ```
-Replace [algorithm name] by `kfusion`, `lsdslam`, `orbslam2`, `orbslam3`, `openvins`, `aloam`, `floam` `legoloam`.
+Replace [algorithm name] by `kfusion`, `lsdslam`, `orbslam2`, `orbslam3`, `openvins`, `aloam`, `floam`, `legoloam`.
 <br>
 Now you have: 
 * **Docker IMAGE:** [algorithm name]-img
