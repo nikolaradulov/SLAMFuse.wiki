@@ -14,23 +14,37 @@ $ sudo service docker start
 $ sudo chmod 777 /var/run/docker.sock
 ```
 
-
-<!-- ==============================================Algorithm Volume========================================================= -->
-# 2. Generate Algorithm Volume
+<!-- ==============================================Start with Docker========================================================= -->
+# 2. Start with Docker
+## 2.1 Build SLAMBench
 ```
 $ sudo apt-get install git
 $ git clone https://github.com/nikolaradulov/slambench.git slambench # NEED TO CHANGE THE LINK IF MOVES TO PAMELA-PROJECT
 $ cd ~/slambench/
+$ docker build . -t slambench/main
+```
+## 2.2 Build Algorithm
+```
+$ cd ~/slambench/
 $ ./scripts/algorithm-vol.sh [algorithm name]
 ```
-Replace [algorithm name] by `kfusion`, `lsdslam`, `orbslam2`, `orbslam3`, `openvins`, `aloam`, `floam`, `legoloam`.
-<br>
+Replace [algorithm name] by `kfusion`, `lsdslam`, `orbslam2`, `orbslam3`, `openvins`, `aloam`, `floam`, `legoloam`.<br>
 Now you have: 
 * **Docker IMAGE:** [algorithm name]-img
 * **Docker CONTAINER:** [algorithm name]
 * **Docker VOLUME:** [algorithm name]-vol
 
 The `[algorithm name]-vol` contains all the necessary components for  evaluating algorithm on SLAMBench.
+
+## 2.3 Build dataset
+```
+python3 starter.py dataset -t make -d ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -v KITTI07
+```
+check `~/slambench/datasets/command.txt` for more details.
+## 2.4 Run Algorithm
+```
+$ python3 starter.py run -t gui -dv KITTI07 -d 2011_09_30_drive_0027_sync.slam -a floam/libfloam-original-library.so
+```
 
 <!-- ==============================================Build SLAMBench without Docker (OPTIONAL)========================================================= -->
 # 3. Build SLAMBench without Docker (OPTIONAL) 
