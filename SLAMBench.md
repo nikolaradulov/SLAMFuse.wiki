@@ -65,7 +65,15 @@ $ make slambench
 ```
 $ make ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam
 ```
-## 3.3 Copy Dependencies and Libraries
+
+## 3.3 Build Algorithm
+```
+$ cd ~/slambench/
+$ ./scripts/algorithm-vol.sh [algorithm name]
+```
+Replace [algorithm name] by `kfusion`, `lsdslam`, `orbslam2`, `orbslam3`, `openvins`, `aloam`, `floam`, `legoloam`.<br>
+
+## 3.4 Copy Dependencies and Libraries
 ```
 $ sudo mkdir /deps
 $ sudo docker cp [algorithm name]:/deps/[algorithm name]/ /deps/[algorithm name]/
@@ -83,7 +91,7 @@ After these instructions, you will have:
 ```
 **Hints:** If Docker images takes too much memory, use `docker rm [algorithm name]`, `docker volume rm [algorithm name]`, `docker rmi [algorithm name]-img` and `docker system prune` to free memory.
 
-## 3.4 Modify configuration file (OPTIONAL)
+## 3.5 Modify configuration file (OPTIONAL)
 For some algorithms, like `aloam` and `legoloam`, you will have extra `configs` directory which contains `configs.yaml`. It allows user to customize the configuration for different dataset without re-compile the algorithm. To modify it:
 ```
 $ sudo nano /deps/[algorithm name]/configs/configs.yaml
