@@ -114,12 +114,12 @@ Add `-h` or `--help` to list parameters, for example, you can use `-configs` or 
 
 <!-- ==============================================Visualization========================================================= -->
 # 4. ___Visualize Experiment Results___ 
-## Save results
+## 4.1 Save results
 To save the result you would need `--log-file [filename]` or `-o [filename]` and `--save-groundtruth [filename]` or `-sgt [filename]` , for exmaple, `-o ./results/log_files/F-LOAM_KITTI07.txt -sgt ./results/groundtruth/KITTI07.txt`, you need a `_` in the log filename, as the string before the first `_` will be used as a label in visualization.
 ```
 $ ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/floam/lib/libfloam-original-library.so --gui true --log-file ./results/log_files/F-LOAM_KITTI07.txt --save-groundtruth ./results/groundtruth/KITTI07.txt
 ```
-## Visualize results
+## 4.2 Visualize results
 ```
 $ sudo apt-get install python3-pip
 $ pip install matplotlib
