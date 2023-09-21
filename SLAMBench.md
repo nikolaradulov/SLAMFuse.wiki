@@ -15,6 +15,7 @@ $ sudo chmod 777 /var/run/docker.sock
 ```
 
 <!-- ==============================================Start with Docker========================================================= -->
+<br><br>
 # 2. Start with Docker
 ## 2.1 Build SLAMBench
 ```
@@ -35,7 +36,7 @@ Now you have:
 * **Docker VOLUME:** [algorithm name]-vol
 
 The `[algorithm name]-vol` contains all the necessary components for  evaluating algorithm on SLAMBench. <br>
-Hints: If Docker images takes too much memory and already have `[algorithm name]-vol`, you can use `docker rm [algorithm name]`, `docker rmi [algorithm name]-img` and `docker system prune` to free memory.
+**Hints**: If Docker images takes too much memory and you already have `[algorithm name]-vol`, you can use `docker rm [algorithm name]`, `docker rmi [algorithm name]-img` and `docker system prune` to free memory.
 
 ## 2.3 Build dataset
 ```
@@ -54,6 +55,7 @@ $ python3 starter.py run -t interactive-gui -dv KITTI07 -d 2011_09_30_drive_0027
 then follows the instructions after section 3.5 to run the algorithms.
 
 <!-- ==============================================Build SLAMBench without Docker (OPTIONAL)========================================================= -->
+<br><br>
 # 3. Build SLAMBench without Docker (OPTIONAL) 
 **If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
 
@@ -119,6 +121,8 @@ To save the result you would need `--log-file [filename]` or `-o [filename]` and
 ```
 $ ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/floam/lib/libfloam-original-library.so --gui true --log-file ./results/log_files/F-LOAM_KITTI07.txt --save-groundtruth ./results/groundtruth/KITTI07.txt
 ```
+
+<br><br>
 ## Visualize results
 ```
 $ sudo apt-get install python3-pip
