@@ -34,7 +34,8 @@ Now you have:
 * **Docker CONTAINER:** [algorithm name]
 * **Docker VOLUME:** [algorithm name]-vol
 
-The `[algorithm name]-vol` contains all the necessary components for  evaluating algorithm on SLAMBench.
+The `[algorithm name]-vol` contains all the necessary components for  evaluating algorithm on SLAMBench. <br>
+Hints: If Docker images takes too much memory and already have `[algorithm name]-vol`, you can use `docker rm [algorithm name]`, `docker rmi [algorithm name]-img` and `docker system prune` to free memory.
 
 ## 2.3 Build dataset
 ```
