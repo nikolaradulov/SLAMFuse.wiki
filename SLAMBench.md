@@ -38,7 +38,7 @@ The `[algorithm name]-vol` contains all the necessary components for  evaluating
 
 ## 2.3 Build dataset
 ```
-python3 starter.py dataset -t make -d ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -v KITTI07
+$ python3 starter.py dataset -t make -d ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -v KITTI07
 ```
 check `~/slambench/datasets/command.txt` for more details.
 
@@ -50,7 +50,7 @@ If you want to have more control of the filesystem, then you will need `-t inter
 ```
 $ python3 starter.py run -t interactive-gui -dv KITTI07 -d 2011_09_30_drive_0027_sync.slam -a floam/libfloam-original-library.so
 ```
-then follows the instructions after section 3.6 to run the algorithms.
+then follows the instructions after section 3.5 to run the algorithms.
 
 <!-- ==============================================Build SLAMBench without Docker (OPTIONAL)========================================================= -->
 # 3. Build SLAMBench without Docker (OPTIONAL) 
@@ -75,6 +75,7 @@ $ make ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam
 ## 3.3 Build Algorithm
 ```
 $ cd ~/slambench/
+$ cp ./build/lib/libslambench-c-wrapper.a .
 $ ./scripts/algorithm-vol.sh [algorithm name]
 ```
 Replace [algorithm name] by `kfusion`, `lsdslam`, `orbslam2`, `orbslam3`, `openvins`, `aloam`, `floam`, `legoloam`.<br>
