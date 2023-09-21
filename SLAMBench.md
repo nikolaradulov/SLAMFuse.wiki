@@ -41,9 +41,14 @@ The `[algorithm name]-vol` contains all the necessary components for  evaluating
 python3 starter.py dataset -t make -d ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -v KITTI07
 ```
 check `~/slambench/datasets/command.txt` for more details.
+
 ## 2.4 Run Algorithm
 ```
 $ python3 starter.py run -t gui -dv KITTI07 -d 2011_09_30_drive_0027_sync.slam -a floam/libfloam-original-library.so
+```
+If you want to have more control of the filesystem, then you will need `-t interactive-gui`
+```
+$ python3 starter.py run -t interactive-gui -dv KITTI07 -d 2011_09_30_drive_0027_sync.slam -a floam/libfloam-original-library.so
 ```
 
 <!-- ==============================================Build SLAMBench without Docker (OPTIONAL)========================================================= -->
@@ -98,7 +103,7 @@ $ sudo nano /deps/[algorithm name]/configs/configs.yaml
 ```
 Use **Ctrl + O** then **Enter** to save the file. Use **Ctrl + X** to exit Nano.
 
-## 3.5 Run the algorithm
+## 3.6 Run the algorithm
 ```
 $ ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/legoloam/lib/liblegoloam-original-library.so --gui true
 ```
