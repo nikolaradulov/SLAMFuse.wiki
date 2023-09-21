@@ -55,7 +55,7 @@ $ python3 starter.py run -t interactive-gui -dv KITTI07 -d 2011_09_30_drive_0027
 then follows the instructions after section 3.5 to run the algorithms.
 
 <!-- ==============================================Build SLAMBench without Docker (OPTIONAL)========================================================= -->
-<br>
+<br><br>
 # 3. Build SLAMBench without Docker (OPTIONAL) 
 **If you are using Ubuntu-20.04**, you can skip the process of building **SLAMBench Container** and **Dataset Volume**, and build SLAMBench on your host machine instead.
 
@@ -115,7 +115,7 @@ $ ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_dri
 Add `-h` or `--help` to list parameters, for example, you can use `-configs` or `--configuration` to specify the path to your own configuration file in A-LOAM and LeGO-LOAM.
 
 <!-- ==============================================Visualization========================================================= -->
-<br>
+<br><br>
 # Visualize Experiment Results
 ## Save results
 To save the result you would need `--log-file [filename]` or `-o [filename]` and `--save-groundtruth [filename]` or `-sgt [filename]` , for exmaple, `-o ./results/log_files/F-LOAM_KITTI07.txt -sgt ./results/groundtruth/KITTI07.txt`, you need a `_` in the log filename, as the string before the first `_` will be used as a label in visualization.
