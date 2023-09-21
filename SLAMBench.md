@@ -85,7 +85,7 @@ Add `-h` or `--help` to list parameters, for example, you can use `-configs` or 
 <!-- ==============================================Visualization========================================================= -->
 # Visualize Experiment Results
 ## Save results
-To save the result you would need `--log-file [filename]` or `-o [filename]` and `--save-groundtruth [filename]` or `-o [filename]` , for exmaple, `--log-file ./results/log_files/LeGO-LOAM_KITTI_07.txt --save-groundtruth ./results/groundtruth/KITTI_07.txt`, you need a `_` in the log filename, as the string before the first `_` will be used as a label in visualization.
+To save the result you would need `--log-file [filename]` or `-o [filename]` and `--save-groundtruth [filename]` or `-sgt [filename]` , for exmaple, `--log-file ./results/log_files/LeGO-LOAM_KITTI_07.txt --save-groundtruth ./results/groundtruth/KITTI_07.txt`, you need a `_` in the log filename, as the string before the first `_` will be used as a label in visualization.
 ```
 $ ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/legoloam/lib/liblegoloam-original-library.so --gui true --log-file ./results/log_files/LeGO-LOAM_KITTI07.txt --save-groundtruth ./results/groundtruth/KITTI07.txt
 ```
