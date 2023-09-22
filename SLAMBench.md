@@ -27,6 +27,7 @@ $ docker build . -t slambench/main
 ```
 $ cd ~/slambench/
 $ ./scripts/algorithm-vol.sh [algorithm name]
+$ ./scripts/algorithm-vol.sh floam
 ```
 Replace [algorithm name] by `kfusion`, `lsdslam`, `orbslam2`, `orbslam3`, `openvins`, `aloam`, `floam`, `legoloam`.<br>
 Now you have: 
