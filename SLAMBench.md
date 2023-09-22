@@ -110,7 +110,7 @@ Use **Ctrl + O** then **Enter** to save the file. Use **Ctrl + X** to exit Nano.
 ## 3.6 Run the algorithm
 ```
 $ cd /path/to/slambench
-$ ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/legoloam/lib/liblegoloam-original-library.so --gui true
+$ ./build/bin/slambench -i ./datasets/KITTI/2011_09_30_drive_0027/2011_09_30_drive_0027_sync.slam -load /deps/floam/lib/libfloam-original-library.so --gui true
 ```
 Add `-h` or `--help` to list parameters, for example, you can use `-configs` or `--configuration` to specify the path to your own configuration file in A-LOAM and F-LOAM.
 
