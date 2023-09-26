@@ -48,7 +48,7 @@ check `~/slambench/datasets/command.txt` for more details.
 ```
 $ python3 starter.py run -t gui -dv KITTI07 -d 2011_09_30_drive_0027_sync.slam -a floam/libfloam-original-library.so
 ```
-If you want to have more control of the filesystem, then you will need `-t interactive-gui`, it allows you to modify the configuration file, visualize results, and so on.
+**If you want to have more control of the filesystem**, then you will need `-t interactive-gui`, it allows you to modify the configuration file, visualize results, and so on.
 ```
 $ python3 starter.py run -t interactive-gui -dv KITTI07 -d 2011_09_30_drive_0027_sync.slam -a floam/libfloam-original-library.so
 ```
