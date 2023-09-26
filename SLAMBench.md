@@ -19,7 +19,7 @@ $ sudo chmod 777 /var/run/docker.sock
 ## 2.1 Build SLAMBench
 ```
 $ sudo apt-get install git
-$ git clone https://github.com/nikolaradulov/slambench.git slambench # NEED TO CHANGE THE LINK IF MOVES TO PAMELA-PROJECT
+$ git clone --branch SLAMBench-conteinarisation https://github.com/nikolaradulov/slambench.git slambench # NEED TO CHANGE THE LINK IF MOVES TO PAMELA-PROJECT
 $ cd ~/slambench/
 $ docker build . -t slambench/main
 ```
