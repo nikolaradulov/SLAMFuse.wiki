@@ -4,7 +4,7 @@ NOTE: This article might be subject to further revisions
 We assume that all the dependencies needed are installed and that the main container is present on the host machine. For this refer back to [Installation Guide](https://github.com/nikolaradulov/slambench/wiki/Container-SLAMBench).
 
 ## Quick Start
-[quick start from beginning](https://github.com/nikolaradulov/slambench/wiki/SLAMBench)
+[Quick start from very beginning](https://github.com/nikolaradulov/slambench/wiki/SLAMBench)
 
 ## The starter.py wrapper
 Using SLAMBench with GUI from within the container is dependent on the operating system of the host. To make matters simple for the user the starter.py program exists. This is essentially a wrapper that sets the required variables and command line for using the application. It's used to create volumes for the datasets, install the distribution for SLAMBench and run benchmarking. 
