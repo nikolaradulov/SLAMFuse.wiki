@@ -17,6 +17,7 @@ $ sudo chmod 777 /var/run/docker.sock
 <!-- ==============================================Start with Docker========================================================= -->
 # 2. ___Start with Docker___
 ## 2.1 Build SLAMBench
+make sure you are using `SLAMBench-conteinarisation` branch
 ```
 $ sudo apt-get install git
 $ git clone --branch SLAMBench-conteinarisation https://github.com/nikolaradulov/slambench.git slambench # NEED TO CHANGE THE LINK IF MOVES TO PAMELA-PROJECT
