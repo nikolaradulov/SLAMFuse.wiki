@@ -1,4 +1,4 @@
-** WARNING: as the system is in development, changes occur more frequently than we update the docker hub image. As such we recommand using the alternative intructions. **
+**WARNING: as the system is in development, changes occur more frequently than we update the docker hub image. As such we recommand using the alternative intructions.**
 # Dependencies
 We have tried to make our latest version of slambench as portable as possible. Currently it's been tested with Ubuntu 20.04 and on Windows 10 using WSL2. It should work on any Linux distribution at least in command line interface mode, and on WSL1 again in command line interface only. Before using the tool 
 **Docker** needs to be installed on the host machine. See installation instructions [here](https://docs.docker.com/engine/install/). For windows we recommend Docker Desktop. 
