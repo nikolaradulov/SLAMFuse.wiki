@@ -3,4 +3,5 @@
 
 **NOTE: in ubuntu run everything with sudo**
 
-**SLAMBench** =  a framework that supports a wide range of sensors and datasets, allowing the evaluation of SLAM systems using qualitative and quantitative metrics, with plug-and-play algorithm support
+**SLAMBench** is a framework that supports a wide range of sensors and datasets, allowing the evaluation of SLAM systems using qualitative and quantitative metrics, with plug-and-play algorithm support. The current iteration, SLAMBench4.0 adds lidar support and introduces container approach
+for SLAMBench, and contribute container implementations of the previously supported SLAM systems. For more details on Lidar support see [this page](https://github.com/nikolaradulov/slambench/wiki/Lidar-support). For more details on the benefits of containers please check out [this page](https://github.com/nikolaradulov/slambench/wiki/SLAMBench-and-containers)
