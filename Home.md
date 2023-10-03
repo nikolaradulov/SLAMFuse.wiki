@@ -6,7 +6,7 @@
 **SLAMBench** is a framework that supports a wide range of sensors and datasets, allowing the evaluation of SLAM systems using qualitative and quantitative metrics, with plug-and-play algorithm support. The current iteration, SLAMBench4.0 adds lidar support and introduces container approach
 for SLAMBench, and contribute container implementations of the previously supported SLAM systems. For more details on Lidar support see [this page](https://github.com/nikolaradulov/slambench/wiki/Lidar-support). For more details on the benefits of containers please check out [this page](https://github.com/nikolaradulov/slambench/wiki/SLAMBench-and-containers)
 
-SLAMBench can be either used with Docker containers on natively on the host device. For Container installation please see the instructions [here](https://github.com/nikolaradulov/slambench/wiki/Container-SLAMBench). An example of using the container version of SLAMBench is [here](https://github.com/nikolaradulov/slambench/wiki/Demos). **NOTE: algorithms utilizing cuda do not currently have container versions**
+SLAMBench can be either used with Docker containers or natively on the host device. For Container installation please see the instructions [here](https://github.com/nikolaradulov/slambench/wiki/Container-SLAMBench). An example of using the container version of SLAMBench is [here](https://github.com/nikolaradulov/slambench/wiki/Demos). **NOTE: algorithms utilizing cuda do not currently have container versions**
 
 To use SLAMBench without docker have a look [here](https://github.com/nikolaradulov/slambench/wiki/SLAMBench)
 
