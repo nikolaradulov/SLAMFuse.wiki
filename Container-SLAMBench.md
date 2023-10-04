@@ -12,7 +12,7 @@ It will first try to download the image and if that fails it will build it from 
 # Alternative instructions:
 * The image can simply be downloaded by executing: `docker pull slambench/main`
 * The image can be built by doing: 
-  1. git clone https://github.com/nikolaradulov/slambench.git
+  1. git clone --branch SLAMBench-conteinarisation https://github.com/nikolaradulov/slambench.git
   2. cd ./slambench
   3. docker build . -t slambench/main
 
