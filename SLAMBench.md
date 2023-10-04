@@ -53,7 +53,7 @@ $ python3 starter.py run -t gui -dv KITTI07 -d 2011_09_30_drive_0027_sync.slam -
 ```
 $ python3 starter.py run -t interactive-gui -dv KITTI07 -d 2011_09_30_drive_0027_sync.slam -a floam/libfloam-original-library.so
 ```
-then follows the instructions after section 3.5 to run the algorithms.
+then follows the instructions after [section 3.5](https://github.com/nikolaradulov/slambench/wiki/SLAMBench#35-modify-configuration-file-optional) to run the algorithms.
 
 <!-- ==============================================Build SLAMBench without Docker (OPTIONAL)========================================================= -->
 # 3. ___Build SLAMBench without Docker (OPTIONAL)___
