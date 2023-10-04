@@ -30,7 +30,7 @@ $ cd ~/slambench/
 $ ./scripts/algorithm-vol.sh [algorithm name]
 $ ./scripts/algorithm-vol.sh floam
 ```
-Replace [algorithm name] by `kfusion`, `lsdslam`, `orbslam2`, `orbslam3`, `openvins`, `aloam`, `floam`, `legoloam`.<br>
+Replace [algorithm name] by `orbslam3`, `floam`, etc.
 Now you have: 
 * **Docker IMAGE:** [algorithm name]-img
 * **Docker CONTAINER:** [algorithm name]
