@@ -39,21 +39,20 @@ Create a JSON configuration file specifying the perturbations. The configuration
 Example configuration:
 ```json
 {
-    "modifications": [
+    "frames": [
         {
-            "frame_id": 1,
-            "filters": {
-                "brightness": 50,
-                "contrast": -50,
-                "blur": 3
-            }
-        },
-        {
-            "frame_id": 5,
-            "filters": {
-                "brightness": -100,
-                "contrast": 100,
-                "blur": 1
+            "id_range": [1, 900],
+            "camera": [
+                "brightness"
+            ],
+            "sensor_settings": {
+                "camera": {
+                    "mean": 100,
+                    "standard_deviation": 10,
+                    "kernel_size": 1,
+                    "brightness": 100,
+                    "contrast": 0
+                }
             }
         }
     ]
