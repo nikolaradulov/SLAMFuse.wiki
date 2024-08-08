@@ -27,6 +27,47 @@ This SLAM benchmarking tool incorporates a fuzzing mechanism tailored specifical
    pip install -r requirements.txt
    ```
 
+## Changes to Algorithm Implementations
+
+To utilize the fuzzing mechanism with your own SLAM algorithms, you need to implement a counter system that tracks the frames consumed by the algorithm. This is essential for the mechanism to correctly apply perturbations to the appropriate frames.
+
+### Implementation Steps
+
+1. **Frame Counter Initialization:**
+   - The `frame_counter` is an attribute of the `SLAMBenchLibraryHelper` class and is used to keep track of the current frame being processed.
+
+2. **Incrementing the Frame Counter:**
+   - The frame counter must be incremented each time `sb_process_once` is called within the algorithm.
+   - Add the following line to the `sb_process_once` function to increment the counter:
+   ```cpp
+   bool sb_process_once(SLAMBenchLibraryHelper * slam_settings) {
+       slam_settings->frame_counter++;
+       // Existing processing logic
+   }
+   ```
+   - This ensures that the fuzzing mechanism correctly identifies the current frame and applies the appropriate perturbations.
+
+3. **Refer to Test Implementation:**
+   - You can refer to the `test_library` for an implementation example on how to properly integrate this functionality with your algorithm.
+
+### Example
+
+Here’s how your `sb_process_once` function might look:
+
+```cpp
+bool sb_process_once(SLAMBenchLibraryHelper * slam_settings) {
+    // Increment the frame counter
+    slam_settings->frame_counter++;
+    
+    // Your SLAM algorithm's processing logic
+    // ...
+    
+    return true; // or false based on your processing outcome
+}
+```
+
+This small addition is crucial for the correct operation of the fuzzing mechanism, allowing it to accurately track and perturb the data fed into your SLAM algorithm.
+
 ## Usage
 
 ### Configuration
