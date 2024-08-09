@@ -37,7 +37,7 @@ To utilize the fuzzing mechanism with your own SLAM algorithms, you need to impl
    - The `frame_counter` is an attribute of the `SLAMBenchLibraryHelper` class and is used to keep track of the current frame being processed.
 
 2. **Incrementing the Frame Counter:**
-   - The frame counter must be incremented each time `sb_process_once` is called within the algorithm.
+   - The frame counter must be incremented each time `sb_process_once` is called within the algorithm OR whenever else the algorithm utilises a frame
    - Add the following line to the `sb_process_once` function to increment the counter:
    ```cpp
    bool sb_process_once(SLAMBenchLibraryHelper * slam_settings) {
