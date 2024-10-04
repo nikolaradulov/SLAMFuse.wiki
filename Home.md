@@ -8,6 +8,6 @@ for SLAMBench, and contribute container implementations of the previously suppor
 
 SLAMBench can be either used with Docker containers or natively on the host device. For Container installation please see the instructions [here](https://github.com/nikolaradulov/slambench/wiki/Container-SLAMBench). An example of using the container version of SLAMBench is [here](https://github.com/nikolaradulov/slambench/wiki/Demos). **NOTE: algorithms utilizing cuda do not currently have container versions**
 
-To use SLAMBench without docker have a lookTo use SLAMBench without docker have a look [here](https://github.com/nikolaradulov/slambench/wiki/SLAMBench)
+To use SLAMBench without docker have a look [here](https://github.com/nikolaradulov/slambench/wiki/SLAMBench)
 
 Compared with other benchmark tools, SLAMBench offers full control over the algorithm’s execution flow. It precisely calculates metrics for each frame and detects frames with significant relative pose errors (RPE). Furthermore, SLAMBench offers the capability to restart the algorithm from these pinpointed frames and incorporates an interface for the extraction and visualization of internal algorithmic processes. The last section on [this page](https://github.com/nikolaradulov/slambench/wiki/SLAMBench) contains instructions on visualisation.
